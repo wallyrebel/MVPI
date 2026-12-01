@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29",
+    "generated_at": "2026-12-01",
     "formula_version": "MVPI-0.3",
     "external_opponents": 114,
     "external_opponents_rated": 113,
@@ -10,123 +10,123 @@
     "external_rating_calibration": {
       "status": "calibrated",
       "teams": 246,
-      "slope": 0.08064476280944691,
-      "intercept": 0.11764129759288568,
+      "slope": 0.08064455230354803,
+      "intercept": 0.11764755392706086,
       "equivalent_matches": 8,
       "opponent_priors": {
-        "external:/al/albertville/albertville-aggies/volleyball": 1.2305390243632532,
-        "external:/al/alexandria/alexandria-valley-cubs/volleyball": 1.5289246467582067,
-        "external:/al/anniston/faith-christian-lions/volleyball": 0.6902191135399587,
-        "external:/al/arab/arab-knights/volleyball": 1.722472077500879,
-        "external:/al/athens/athens-golden-eagles/volleyball": 0.6095743507305118,
-        "external:/al/athens/lindsay-lane-christian-academy-lions/volleyball": 0.7144125423827928,
-        "external:/al/auburn/auburn-tigers/volleyball": 1.0127981647777464,
-        "external:/al/birmingham/briarwood-christian-lions/volleyball": 2.6821447549332973,
-        "external:/al/birmingham/mountain-brook-spartans/volleyball": 2.843434280552191,
-        "external:/al/birmingham/oak-mountain-eagles/volleyball": 1.6095694095676536,
-        "external:/al/birmingham/shades-valley-mounties/volleyball": 0.4563493013925627,
-        "external:/al/butler/choctaw-county-tigers/volleyball": -0.7452576644681962,
-        "external:/al/chelsea/chelsea-hornets/volleyball": 1.6660207435342664,
-        "external:/al/daphne/bayside-academy-admirals/volleyball": 2.3434367511336207,
-        "external:/al/decatur/austin-black-bears/volleyball": 2.440210466504957,
-        "external:/al/decatur/decatur-heritage-christian-academy-eagles/volleyball": -0.5517102337255237,
-        "external:/al/elberta/elberta-warriors/volleyball": 0.5450585404829543,
-        "external:/al/fairhope/fairhope-pirates/volleyball": 2.1337603678290584,
-        "external:/al/fayette/fayette-county-tigers/volleyball": 1.3111837871727001,
-        "external:/al/florence/rogers-pirates/volleyball": -0.027519275464118767,
-        "external:/al/foley/foley-lions/volleyball": 0.2950597757736689,
-        "external:/al/gardendale/gardendale-rockets/volleyball": 1.125700832710972,
-        "external:/al/grant/kate-duncan-smith-dar-patriots/volleyball": 1.3756995974202575,
-        "external:/al/guin/marion-county-red-raiders/volleyball": 0.3676400623021711,
-        "external:/al/gulf-shores/gulf-shores-dolphins/volleyball": 1.6821496960961557,
-        "external:/al/guntersville/guntersville-wildcats/volleyball": 2.2547275120432286,
-        "external:/al/harvest/sparkman-senators/volleyball": 1.182152166677585,
-        "external:/al/helena/helena-huskies/volleyball": 1.4724733127915939,
-        "external:/al/homewood/homewood-patriots/volleyball": 2.246663035762284,
-        "external:/al/hoover/hoover-bucs/volleyball": 1.5773115044438748,
-        "external:/al/hoover/spain-park-jaguars/volleyball": 2.4805328479096804,
-        "external:/al/huntsville/grissom-tigers/volleyball": 0.5611874930448437,
-        "external:/al/huntsville/st-john-paul-ii-falcons/volleyball": 1.778923411467492,
-        "external:/al/irvington/bryant-hurricanes/volleyball": 1.0047336884968017,
-        "external:/al/madison/bob-jones-patriots/volleyball": 2.746660565180855,
-        "external:/al/madison/james-clemens-jets/volleyball": 1.56924702816293,
-        "external:/al/millry/millry-wildcats/volleyball": 0.1982860604023326,
-        "external:/al/mobile/baker-hornets/volleyball": 0.6015098744495672,
-        "external:/al/mobile/faith-academy-rams/volleyball": 2.270856464605118,
-        "external:/al/mobile/mcgill-toolen-yellowjackets/volleyball": 3.738591147737052,
-        "external:/al/mobile/mobile-christian-leopards/volleyball": 1.8756971268388285,
-        "external:/al/mobile/st-lukes-episcopal-wildcats/volleyball": 0.8757020680016866,
-        "external:/al/mobile/st-pauls-episcopal-saints/volleyball": 1.6660207435342664,
-        "external:/al/mobile/ums-wright-prep-bulldogs/volleyball": 1.5047312179153725,
-        "external:/al/montgomery/montgomery-academy-eagles/volleyball": 2.5208552293144035,
-        "external:/al/montgomery/trinity-presbyterian-wildcats/volleyball": 0.8031217814731844,
-        "external:/al/moody/moody-blue-devils/volleyball": 0.7224770186637375,
-        "external:/al/northport/tuscaloosa-county-wildcats/volleyball": 0.4724782539544521,
-        "external:/al/odenville/st-clair-county-fighting-saints/volleyball": 1.2305390243632532,
-        "external:/al/pelham/pelham-panthers/volleyball": 1.4240864551059256,
-        "external:/al/pell-city/pell-city-panthers/volleyball": 0.7386059712256269,
-        "external:/al/pike-road/pike-road-patriots/volleyball": 1.8192457928722157,
-        "external:/al/pinson/clay-chalkville-cougars/volleyball": -0.10009956199262098,
-        "external:/al/red-bay/red-bay-tigers/volleyball": -0.4468720420732427,
-        "external:/al/rogersville/lauderdale-county-tigers/volleyball": 1.2627969294870318,
-        "external:/al/semmes/mary-g-montgomery-vikings/volleyball": 0.22247948924516664,
-        "external:/al/spanish-fort/spanish-fort-toros/volleyball": 3.1014975215424214,
-        "external:/al/sweet-water/sweet-water-bulldogs/volleyball": -0.08397060943073158,
-        "external:/al/sylacauga/sylacauga-aggies/volleyball": 0.6015098744495672,
-        "external:/al/talladega/alabama-school-for-the-deaf-silent-warriors/volleyball": -1.7210592944625038,
-        "external:/al/tuscaloosa/hillcrest-patriots/volleyball": 0.6418322558542906,
-        "external:/al/vernon/lamar-county-bulldogs/volleyball": 1.0369915936205805,
-        "external:/al/vestavia-hills/vestavia-hills-rebels/volleyball": 1.8676326505578835,
-        "external:/al/wetumpka/wetumpka-indians/volleyball": 0.3031242520546136,
-        "external:/ar/little-rock/arkansas-school-for-the-deaf-leopards/volleyball": -2.0839607271050147,
-        "external:/ar/west-memphis/west-memphis-christian-black-knights/volleyball": 1.907955031962607,
-        "external:/fl/milton/west-florida-baptist-academy-conquerors/volleyball": 0.6902191135399587,
-        "external:/fl/navarre/navarre-raiders/volleyball": 1.2627969294870318,
-        "external:/ga/cave-spring/georgia-school-for-the-deaf-tigers/volleyball": -2.2936371104095765,
-        "external:/ga/jonesboro/elite-scholars-academy-knights/volleyball": 1.0692494987443593,
-        "external:/ga/marietta/pope-greyhounds/volleyball": 2.585371039561961,
-        "external:/il/red-bud/red-bud-musketeers/volleyball": 1.9724708422101647,
-        "external:/ks/olathe/kansas-school-for-the-deaf-jackrabbits/volleyball": -1.6807369130577803,
-        "external:/ky/danville/kentucky-school-for-the-deaf-colonels/volleyball": -2.6000872090854754,
-        "external:/la/baton-rouge/louisiana-school-for-the-deaf-war-eagles/volleyball": -2.285572634128632,
-        "external:/la/donaldsonville/ascension-catholic-bulldogs/volleyball": 1.2144100718013637,
-        "external:/la/gonzales/east-ascension-spartans/volleyball": 0.6257033032924012,
-        "external:/la/mandeville/mandeville-skippers/volleyball": 3.0450461875758084,
-        "external:/la/ruston/ruston-bearcats/volleyball": 1.8515036979959942,
-        "external:/la/st-amant/st-amant-gators/volleyball": 1.206345595520419,
-        "external:/la/watson/live-oak-eagles/volleyball": 0.891831020563576,
-        "external:/mo/jackson/jackson-fighting-indians/volleyball": 2.8595632331140806,
-        "external:/ok/sulphur/oklahoma-school-for-the-deaf-bison/volleyball": -0.8984827138061454,
-        "external:/sc/spartanburg/south-carolina-school-for-the-deaf-and-blind-hornets/volleyball": -1.9549291066098995,
-        "external:/tn/alamo/crockett-county-cavaliers/volleyball": 1.3111837871727001,
-        "external:/tn/arlington/arlington-tigers/volleyball": 2.8837566619569146,
-        "external:/tn/bartlett/bartlett-panthers/volleyball": 1.6740852198152112,
-        "external:/tn/brighton/brighton-cardinals/volleyball": 0.4563493013925627,
-        "external:/tn/collierville/collierville-dragons/volleyball": 2.3595657036955098,
-        "external:/tn/collierville/st-georges-gryphons/volleyball": 0.3595755860212264,
-        "external:/tn/cordova/evangelical-christian-eagles/volleyball": 1.6256983621295429,
-        "external:/tn/cordova/st-benedict-at-auburndale-eagles/volleyball": 0.8837665442826312,
-        "external:/tn/dyer/gibson-county-pioneers/volleyball": 0.38376901486406045,
-        "external:/tn/franklin/battle-ground-academy-wildcats/volleyball": 2.4885973241906245,
-        "external:/tn/germantown/germantown-red-devils/volleyball": 0.8353796865969632,
-        "external:/tn/germantown/houston-mustangs/volleyball": 1.6982786486580452,
-        "external:/tn/jackson/jackson-christian-eagles/volleyball": 1.0853784513062485,
-        "external:/tn/jackson/university-school-of-jackson-bruins/volleyball": 1.3595706448583682,
-        "external:/tn/lakeland/lakeland-preparatory-lions/volleyball": 1.125700832710972,
-        "external:/tn/lawrenceburg/lawrence-county-wildcats/volleyball": 1.883761603119773,
-        "external:/tn/memphis/harding-academy-lions/volleyball": -0.43880756579229807,
-        "external:/tn/memphis/hutchison-sting/volleyball": 0.65796120841618,
-        "external:/tn/memphis/lausanne-collegiate-lynx/volleyball": 1.7466655063437133,
-        "external:/tn/memphis/st-marys-episcopal-turkeys/volleyball": 2.10150246270528,
-        "external:/tn/memphis/white-station-spartans/volleyball": 0.3192532046165029,
-        "external:/tn/middleton/middleton-tigers/volleyball": 0.4321558725497286,
-        "external:/tn/millington/tipton-rosemark-academy-rebels/volleyball": 0.811186257754129,
-        "external:/tn/nashville/valor-college-prep-wildcats/volleyball": 2.9966593298901407,
-        "external:/tn/newbern/dyer-county-choctaws/volleyball": 2.1579537966718925,
-        "external:/tn/rossville/rossville-christian-academy-wolves/volleyball": 1.1660232141156956,
-        "external:/tn/selmer/mcnairy-central-bobcats/volleyball": -0.2130022299258466,
-        "external:/ut/ogden/utah-school-for-the-deaf-and-blind-eagles/volleyball": -2.5355713988379174,
-        "external:/wi/delavan/wisconsin-school-for-the-deaf-firebirds/volleyball": -0.6242905202540259
+        "external:/al/albertville/albertville-aggies/volleyball": 1.2305423757160239,
+        "external:/al/alexandria/alexandria-valley-cubs/volleyball": 1.5289272192391514,
+        "external:/al/anniston/faith-christian-lions/volleyball": 0.6902238752822518,
+        "external:/al/arab/arab-knights/volleyball": 1.7224741447676666,
+        "external:/al/athens/athens-golden-eagles/volleyball": 0.6095793229787038,
+        "external:/al/athens/lindsay-lane-christian-academy-lions/volleyball": 0.7144172409733163,
+        "external:/al/auburn/auburn-tigers/volleyball": 1.012802084496444,
+        "external:/al/birmingham/briarwood-christian-lions/volleyball": 2.682144317179888,
+        "external:/al/birmingham/mountain-brook-spartans/volleyball": 2.843433421786984,
+        "external:/al/birmingham/oak-mountain-eagles/volleyball": 1.6095717715426994,
+        "external:/al/birmingham/shades-valley-mounties/volleyball": 0.4563546736019626,
+        "external:/al/butler/choctaw-county-tigers/volleyball": -0.745249155720903,
+        "external:/al/chelsea/chelsea-hornets/volleyball": 1.666022958155183,
+        "external:/al/daphne/bayside-academy-admirals/volleyball": 2.343437197504987,
+        "external:/al/decatur/austin-black-bears/volleyball": 2.440210660269244,
+        "external:/al/decatur/decatur-heritage-christian-academy-eagles/volleyball": -0.5517022301923878,
+        "external:/al/elberta/elberta-warriors/volleyball": 0.5450636811358653,
+        "external:/al/fairhope/fairhope-pirates/volleyball": 2.1337613615157616,
+        "external:/al/fayette/fayette-county-tigers/volleyball": 1.3111869280195718,
+        "external:/al/florence/rogers-pirates/volleyball": -0.02751264021932559,
+        "external:/al/foley/foley-lions/volleyball": 0.2950655689948666,
+        "external:/al/gardendale/gardendale-rockets/volleyball": 1.1257044577214113,
+        "external:/al/grant/kate-duncan-smith-dar-patriots/volleyball": 1.3757025698624101,
+        "external:/al/guin/marion-county-red-raiders/volleyball": 0.36764566606805976,
+        "external:/al/gulf-shores/gulf-shores-dolphins/volleyball": 1.6821518686158925,
+        "external:/al/guntersville/guntersville-wildcats/volleyball": 2.254728189971084,
+        "external:/al/harvest/sparkman-senators/volleyball": 1.1821556443338948,
+        "external:/al/helena/helena-huskies/volleyball": 1.472476032626668,
+        "external:/al/homewood/homewood-patriots/volleyball": 2.2466637347407286,
+        "external:/al/hoover/hoover-bucs/volleyball": 1.5773139506212803,
+        "external:/al/hoover/spain-park-jaguars/volleyball": 2.4805329364210182,
+        "external:/al/huntsville/grissom-tigers/volleyball": 0.561192591596575,
+        "external:/al/huntsville/st-john-paul-ii-falcons/volleyball": 1.7789253313801505,
+        "external:/al/irvington/bryant-hurricanes/volleyball": 1.0047376292660892,
+        "external:/al/madison/bob-jones-patriots/volleyball": 2.7466599590227267,
+        "external:/al/madison/james-clemens-jets/volleyball": 1.5692494953909255,
+        "external:/al/millry/millry-wildcats/volleyball": 0.1982921062306089,
+        "external:/al/mobile/baker-hornets/volleyball": 0.6015148677483491,
+        "external:/al/mobile/faith-academy-rams/volleyball": 2.2708571004317935,
+        "external:/al/mobile/mcgill-toolen-yellowjackets/volleyball": 3.7385879523563674,
+        "external:/al/mobile/mobile-christian-leopards/volleyball": 1.875698794144408,
+        "external:/al/mobile/st-lukes-episcopal-wildcats/volleyball": 0.8757063455804124,
+        "external:/al/mobile/st-pauls-episcopal-saints/volleyball": 1.666022958155183,
+        "external:/al/mobile/ums-wright-prep-bulldogs/volleyball": 1.504733853548087,
+        "external:/al/montgomery/montgomery-academy-eagles/volleyball": 2.5208552125727923,
+        "external:/al/montgomery/trinity-presbyterian-wildcats/volleyball": 0.803126248507219,
+        "external:/al/moody/moody-blue-devils/volleyball": 0.7224816962036711,
+        "external:/al/northport/tuscaloosa-county-wildcats/volleyball": 0.4724835840626722,
+        "external:/al/odenville/st-clair-county-fighting-saints/volleyball": 1.2305423757160239,
+        "external:/al/pelham/pelham-panthers/volleyball": 1.424089301244539,
+        "external:/al/pell-city/pell-city-panthers/volleyball": 0.7386106066643807,
+        "external:/al/pike-road/pike-road-patriots/volleyball": 1.8192476075319244,
+        "external:/al/pinson/clay-chalkville-cougars/volleyball": -0.10009273729251883,
+        "external:/al/red-bay/red-bay-tigers/volleyball": -0.44686431219777534,
+        "external:/al/rogersville/lauderdale-county-tigers/volleyball": 1.262800196637443,
+        "external:/al/semmes/mary-g-montgomery-vikings/volleyball": 0.22248547192167328,
+        "external:/al/spanish-fort/spanish-fort-toros/volleyball": 3.101495989158338,
+        "external:/al/sweet-water/sweet-water-bulldogs/volleyball": -0.08396382683180922,
+        "external:/al/sylacauga/sylacauga-aggies/volleyball": 0.6015148677483491,
+        "external:/al/talladega/alabama-school-for-the-deaf-silent-warriors/volleyball": -1.7210482385938342,
+        "external:/al/tuscaloosa/hillcrest-patriots/volleyball": 0.641837143900123,
+        "external:/al/vernon/lamar-county-bulldogs/volleyball": 1.0369954501875085,
+        "external:/al/vestavia-hills/vestavia-hills-rebels/volleyball": 1.867634338914053,
+        "external:/al/wetumpka/wetumpka-indians/volleyball": 0.3031300242252213,
+        "external:/ar/little-rock/arkansas-school-for-the-deaf-leopards/volleyball": -2.0839487239598005,
+        "external:/ar/west-memphis/west-memphis-christian-black-knights/volleyball": 1.9079566150658271,
+        "external:/fl/milton/west-florida-baptist-academy-conquerors/volleyball": 0.6902238752822518,
+        "external:/fl/navarre/navarre-raiders/volleyball": 1.262800196637443,
+        "external:/ga/cave-spring/georgia-school-for-the-deaf-tigers/volleyball": -2.293624559949025,
+        "external:/ga/jonesboro/elite-scholars-academy-knights/volleyball": 1.0692532711089278,
+        "external:/ga/marietta/pope-greyhounds/volleyball": 2.585370854415631,
+        "external:/il/red-bud/red-bud-musketeers/volleyball": 1.9724722569086657,
+        "external:/ks/olathe/kansas-school-for-the-deaf-jackrabbits/volleyball": -1.68072596244206,
+        "external:/ky/danville/kentucky-school-for-the-deaf-colonels/volleyball": -2.600073858702508,
+        "external:/la/baton-rouge/louisiana-school-for-the-deaf-war-eagles/volleyball": -2.2855601047186704,
+        "external:/la/donaldsonville/ascension-catholic-bulldogs/volleyball": 1.214413465255314,
+        "external:/la/gonzales/east-ascension-spartans/volleyball": 0.6257082334394134,
+        "external:/la/mandeville/mandeville-skippers/volleyball": 3.045044802545854,
+        "external:/la/ruston/ruston-bearcats/volleyball": 1.8515054284533436,
+        "external:/la/st-amant/st-amant-gators/volleyball": 1.2063490100249594,
+        "external:/la/watson/live-oak-eagles/volleyball": 0.8918352560411219,
+        "external:/mo/jackson/jackson-fighting-indians/volleyball": 2.8595623322476937,
+        "external:/ok/sulphur/oklahoma-school-for-the-deaf-bison/volleyball": -0.8984738050976443,
+        "external:/sc/spartanburg/south-carolina-school-for-the-deaf-and-blind-hornets/volleyball": -1.9549174402741234,
+        "external:/tn/alamo/crockett-county-cavaliers/volleyball": 1.3111869280195718,
+        "external:/tn/arlington/arlington-tigers/volleyball": 2.883755697938758,
+        "external:/tn/bartlett/bartlett-panthers/volleyball": 1.674087413385538,
+        "external:/tn/brighton/brighton-cardinals/volleyball": 0.4563546736019626,
+        "external:/tn/collierville/collierville-dragons/volleyball": 2.359566107965696,
+        "external:/tn/collierville/st-georges-gryphons/volleyball": 0.35958121083770495,
+        "external:/tn/cordova/evangelical-christian-eagles/volleyball": 1.625700682003409,
+        "external:/tn/cordova/st-benedict-at-auburndale-eagles/volleyball": 0.8837708008107671,
+        "external:/tn/dyer/gibson-county-pioneers/volleyball": 0.38377457652876934,
+        "external:/tn/franklin/battle-ground-academy-wildcats/volleyball": 2.488597391651373,
+        "external:/tn/germantown/germantown-red-devils/volleyball": 0.8353840694286383,
+        "external:/tn/germantown/houston-mustangs/volleyball": 1.6982807790766024,
+        "external:/tn/jackson/jackson-christian-eagles/volleyball": 1.0853821815696372,
+        "external:/tn/jackson/university-school-of-jackson-bruins/volleyball": 1.3595736594017007,
+        "external:/tn/lakeland/lakeland-preparatory-lions/volleyball": 1.1257044577214113,
+        "external:/tn/lawrenceburg/lawrence-county-wildcats/volleyball": 1.8837632493747627,
+        "external:/tn/memphis/harding-academy-lions/volleyball": -0.43879985696742063,
+        "external:/tn/memphis/hutchison-sting/volleyball": 0.6579660543608327,
+        "external:/tn/memphis/lausanne-collegiate-lynx/volleyball": 1.746667510458731,
+        "external:/tn/memphis/st-marys-episcopal-turkeys/volleyball": 2.1015035405943423,
+        "external:/tn/memphis/white-station-spartans/volleyball": 0.3192589346859309,
+        "external:/tn/middleton/middleton-tigers/volleyball": 0.43216130791089813,
+        "external:/tn/millington/tipton-rosemark-academy-rebels/volleyball": 0.8111907037375738,
+        "external:/tn/nashville/valor-college-prep-wildcats/volleyball": 2.9966580711637256,
+        "external:/tn/newbern/dyer-county-choctaws/volleyball": 2.157954727206826,
+        "external:/tn/rossville/rossville-christian-academy-wolves/volleyball": 1.1660267338731853,
+        "external:/tn/selmer/mcnairy-central-bobcats/volleyball": -0.212995110517486,
+        "external:/ut/ogden/utah-school-for-the-deaf-and-blind-eagles/volleyball": -2.535558216859669,
+        "external:/wi/delavan/wisconsin-school-for-the-deaf-firebirds/volleyball": -0.624282327265581
       }
     },
     "teams": 248,
@@ -151,36 +151,42 @@
     "classification_fetch": {
       "source_url": "https://www.misshsaa.com/2024/11/19/2025-27-volleyball-regions/",
       "cycle": "2025-27",
-      "retrieved_at": "2026-11-24T19:18:25.563689+00:00",
-      "expires_at": "2026-12-01T19:18:25.563689+00:00",
-      "body_sha256": "9626cdb58833141ae87bbf18d7262aee536569add7e7785ee7b5df1289823151",
+      "retrieved_at": "2026-12-01T19:22:12.283714+00:00",
+      "expires_at": "2026-12-08T19:22:12.283714+00:00",
+      "body_sha256": "ed4178545fd4aaf55f54dc218bcdee5bc1ddeffdffab881dc73ece74e7fc1f89",
       "teams": 226,
-      "used_cache": true,
-      "checked_at": "2026-11-29T19:18:35.157299+00:00",
-      "fallback_reason": "upstream_challenge",
+      "used_cache": false,
+      "checked_at": "2026-12-01T19:22:12.780753+00:00",
+      "fallback_reason": null,
       "live_attempts": [
         {
           "attempt": 1,
           "requested_url": "https://www.misshsaa.com/2024/11/19/2025-27-volleyball-regions/",
-          "retrieved_at": "2026-11-29T19:18:34.986487+00:00",
-          "http_status": 202,
+          "retrieved_at": "2026-12-01T19:22:12.283714+00:00",
+          "http_status": 200,
           "final_url": "https://www.misshsaa.com/2024/11/19/2025-27-volleyball-regions/",
-          "content_type": "text/html",
-          "body_bytes": 212,
-          "body_sha256": "fce201bb0afaa393110304ce9bc9295baab26563b66fd23f266c58cff293d738",
-          "title": null,
-          "table_rows": 0,
-          "parsed_teams": 0,
-          "classes": [],
-          "failure_kind": "upstream_challenge",
-          "error": "Official classification source returned a challenge page"
+          "content_type": "text/html; charset=UTF-8",
+          "body_bytes": 150733,
+          "body_sha256": "ed4178545fd4aaf55f54dc218bcdee5bc1ddeffdffab881dc73ece74e7fc1f89",
+          "title": "2025-27 Volleyball Regions \u2013 Mississippi High School Activities Association",
+          "table_rows": 261,
+          "parsed_teams": 226,
+          "classes": [
+            "1A",
+            "2A",
+            "3A",
+            "4A",
+            "5A",
+            "6A",
+            "7A"
+          ]
         }
       ]
     },
     "team_discovery_source": "https://www.maxpreps.com/ms/volleyball/rankings/1/",
     "ranking_source": "https://www.maxpreps.com/ms/volleyball/rankings/1/",
     "fallback_score_source": "https://api.scorebooklive.com/v2/graphql",
-    "ranking_source_updated_at": "11/27/2026",
+    "ranking_source_updated_at": "11/30/2026",
     "status": "LIVE"
   },
   "rankings": [
@@ -2575,7 +2581,7 @@
       "set_percentage": 60.2,
       "recent": 66.3,
       "media_rank": 123,
-      "media_rating": -1.2,
+      "media_rating": -1.21,
       "association": "MHSAA"
     },
     {
@@ -3940,7 +3946,7 @@
       "set_percentage": 62.2,
       "recent": 26.0,
       "media_rank": 197,
-      "media_rating": -12.32,
+      "media_rating": -12.33,
       "association": "MHSAA"
     },
     {
@@ -5378,1070 +5384,1070 @@
       "state": "AL",
       "rating": 13.8,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/albertville/albertville-aggies/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:02.624953+00:00"
+      "retrieved_at": "2026-12-01T19:23:26.876909+00:00"
     },
     "external:/al/alexandria/alexandria-valley-cubs/volleyball": {
       "team": "Alexandria",
       "state": "AL",
       "rating": 17.5,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/alexandria/alexandria-valley-cubs/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:02.840542+00:00"
+      "retrieved_at": "2026-12-01T19:23:26.950904+00:00"
     },
     "external:/al/anniston/faith-christian-lions/volleyball": {
       "team": "Faith Christian",
       "state": "AL",
       "rating": 7.1,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/anniston/faith-christian-lions/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:02.761912+00:00"
+      "retrieved_at": "2026-12-01T19:23:26.851121+00:00"
     },
     "external:/al/arab/arab-knights/volleyball": {
       "team": "Arab",
       "state": "AL",
       "rating": 19.9,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/arab/arab-knights/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:02.673600+00:00"
+      "retrieved_at": "2026-12-01T19:23:26.919442+00:00"
     },
     "external:/al/athens/athens-golden-eagles/volleyball": {
       "team": "Athens",
       "state": "AL",
       "rating": 6.1,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/athens/athens-golden-eagles/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:02.602047+00:00"
+      "retrieved_at": "2026-12-01T19:23:26.991206+00:00"
     },
     "external:/al/athens/lindsay-lane-christian-academy-lions/volleyball": {
       "team": "Lindsay Lane Christian Academy",
       "state": "AL",
       "rating": 7.4,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/athens/lindsay-lane-christian-academy-lions/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:02.635587+00:00"
+      "retrieved_at": "2026-12-01T19:23:26.885215+00:00"
     },
     "external:/al/auburn/auburn-tigers/volleyball": {
       "team": "Auburn",
       "state": "AL",
       "rating": 11.1,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/auburn/auburn-tigers/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:02.957501+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.135454+00:00"
     },
     "external:/al/birmingham/briarwood-christian-lions/volleyball": {
       "team": "Briarwood Christian",
       "state": "AL",
       "rating": 31.8,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/birmingham/briarwood-christian-lions/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:03.321842+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.103153+00:00"
     },
     "external:/al/birmingham/mountain-brook-spartans/volleyball": {
       "team": "Mountain Brook",
       "state": "AL",
       "rating": 33.8,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/birmingham/mountain-brook-spartans/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:03.042496+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.141085+00:00"
     },
     "external:/al/birmingham/oak-mountain-eagles/volleyball": {
       "team": "Oak Mountain",
       "state": "AL",
       "rating": 18.5,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/birmingham/oak-mountain-eagles/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:03.142491+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.174865+00:00"
     },
     "external:/al/birmingham/shades-valley-mounties/volleyball": {
       "team": "Shades Valley",
       "state": "AL",
       "rating": 4.2,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/birmingham/shades-valley-mounties/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:03.195883+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.200823+00:00"
     },
     "external:/al/butler/choctaw-county-tigers/volleyball": {
       "team": "Choctaw County",
       "state": "AL",
       "rating": -10.7,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/butler/choctaw-county-tigers/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:03.226871+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.220635+00:00"
     },
     "external:/al/chelsea/chelsea-hornets/volleyball": {
       "team": "Chelsea",
       "state": "AL",
       "rating": 19.2,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/chelsea/chelsea-hornets/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:04.024383+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.343882+00:00"
     },
     "external:/al/daphne/bayside-academy-admirals/volleyball": {
       "team": "Bayside Academy",
       "state": "AL",
       "rating": 27.6,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/daphne/bayside-academy-admirals/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:03.489273+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.359175+00:00"
     },
     "external:/al/decatur/austin-black-bears/volleyball": {
       "team": "Austin",
       "state": "AL",
       "rating": 28.8,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/decatur/austin-black-bears/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:03.690698+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.381388+00:00"
     },
     "external:/al/decatur/decatur-heritage-christian-academy-eagles/volleyball": {
       "team": "Decatur Heritage Christian Academy",
       "state": "AL",
       "rating": -8.3,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/decatur/decatur-heritage-christian-academy-eagles/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:03.607657+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.443840+00:00"
     },
     "external:/al/elberta/elberta-warriors/volleyball": {
       "team": "Elberta",
       "state": "AL",
       "rating": 5.3,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/elberta/elberta-warriors/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:03.594950+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.587908+00:00"
     },
     "external:/al/fairhope/fairhope-pirates/volleyball": {
       "team": "Fairhope",
       "state": "AL",
       "rating": 25,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/fairhope/fairhope-pirates/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:03.867838+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.496578+00:00"
     },
     "external:/al/fayette/fayette-county-tigers/volleyball": {
       "team": "Fayette County",
       "state": "AL",
       "rating": 14.8,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/fayette/fayette-county-tigers/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:03.851732+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.636367+00:00"
     },
     "external:/al/florence/rogers-pirates/volleyball": {
       "team": "Rogers",
       "state": "AL",
       "rating": -1.8,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/florence/rogers-pirates/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:03.989880+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.626150+00:00"
     },
     "external:/al/foley/foley-lions/volleyball": {
       "team": "Foley",
       "state": "AL",
       "rating": 2.2,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/foley/foley-lions/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:03.952880+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.656772+00:00"
     },
     "external:/al/gardendale/gardendale-rockets/volleyball": {
       "team": "Gardendale",
       "state": "AL",
       "rating": 12.5,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/gardendale/gardendale-rockets/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:04.188450+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.749419+00:00"
     },
     "external:/al/grant/kate-duncan-smith-dar-patriots/volleyball": {
       "team": "Kate Duncan Smith DAR",
       "state": "AL",
       "rating": 15.6,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/grant/kate-duncan-smith-dar-patriots/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:04.190242+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.721389+00:00"
     },
     "external:/al/guin/marion-county-red-raiders/volleyball": {
       "team": "Marion County",
       "state": "AL",
       "rating": 3.1,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/guin/marion-county-red-raiders/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:04.499937+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.900342+00:00"
     },
     "external:/al/gulf-shores/gulf-shores-dolphins/volleyball": {
       "team": "Gulf Shores",
       "state": "AL",
       "rating": 19.4,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/gulf-shores/gulf-shores-dolphins/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:04.480290+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.846958+00:00"
     },
     "external:/al/guntersville/guntersville-wildcats/volleyball": {
       "team": "Guntersville",
       "state": "AL",
       "rating": 26.5,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/guntersville/guntersville-wildcats/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:04.255548+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.883437+00:00"
     },
     "external:/al/harvest/sparkman-senators/volleyball": {
       "team": "Sparkman",
       "state": "AL",
       "rating": 13.2,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/harvest/sparkman-senators/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:04.716329+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.975688+00:00"
     },
     "external:/al/helena/helena-huskies/volleyball": {
       "team": "Helena",
       "state": "AL",
       "rating": 16.8,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/helena/helena-huskies/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:04.554930+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.937912+00:00"
     },
     "external:/al/homewood/homewood-patriots/volleyball": {
       "team": "Homewood",
       "state": "AL",
       "rating": 26.4,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/homewood/homewood-patriots/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:04.557634+00:00"
+      "retrieved_at": "2026-12-01T19:23:27.992479+00:00"
     },
     "external:/al/hoover/hoover-bucs/volleyball": {
       "team": "Hoover",
       "state": "AL",
       "rating": 18.1,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/hoover/hoover-bucs/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:04.787097+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.064966+00:00"
     },
     "external:/al/hoover/spain-park-jaguars/volleyball": {
       "team": "Spain Park",
       "state": "AL",
       "rating": 29.3,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/hoover/spain-park-jaguars/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:04.910293+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.137874+00:00"
     },
     "external:/al/huntsville/grissom-tigers/volleyball": {
       "team": "Grissom",
       "state": "AL",
       "rating": 5.5,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/huntsville/grissom-tigers/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:04.937604+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.120882+00:00"
     },
     "external:/al/huntsville/st-john-paul-ii-falcons/volleyball": {
       "team": "St. John Paul II",
       "state": "AL",
       "rating": 20.6,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/huntsville/st-john-paul-ii-falcons/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:04.930738+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.167103+00:00"
     },
     "external:/al/irvington/bryant-hurricanes/volleyball": {
       "team": "Bryant",
       "state": "AL",
       "rating": 11,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/irvington/bryant-hurricanes/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:04.908664+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.236072+00:00"
     },
     "external:/al/madison/bob-jones-patriots/volleyball": {
       "team": "Bob Jones",
       "state": "AL",
       "rating": 32.6,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/madison/bob-jones-patriots/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:05.128073+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.217546+00:00"
     },
     "external:/al/madison/james-clemens-jets/volleyball": {
       "team": "James Clemens",
       "state": "AL",
       "rating": 18,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/madison/james-clemens-jets/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:05.145976+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.315904+00:00"
     },
     "external:/al/millry/millry-wildcats/volleyball": {
       "team": "Millry",
       "state": "AL",
       "rating": 1,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/millry/millry-wildcats/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:05.322698+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.344281+00:00"
     },
     "external:/al/mobile/baker-hornets/volleyball": {
       "team": "Baker",
       "state": "AL",
       "rating": 6,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/mobile/baker-hornets/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:05.567927+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.430985+00:00"
     },
     "external:/al/mobile/faith-academy-rams/volleyball": {
       "team": "Faith Academy",
       "state": "AL",
       "rating": 26.7,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/mobile/faith-academy-rams/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:05.306859+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.415054+00:00"
     },
     "external:/al/mobile/mcgill-toolen-yellowjackets/volleyball": {
       "team": "McGill-Toolen",
       "state": "AL",
       "rating": 44.9,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/mobile/mcgill-toolen-yellowjackets/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:05.380051+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.460999+00:00"
     },
     "external:/al/mobile/mobile-christian-leopards/volleyball": {
       "team": "Mobile Christian",
       "state": "AL",
       "rating": 21.8,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/mobile/mobile-christian-leopards/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:05.810403+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.442775+00:00"
     },
     "external:/al/mobile/st-lukes-episcopal-wildcats/volleyball": {
       "team": "St. Luke's Episcopal",
       "state": "AL",
       "rating": 9.4,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/mobile/st-lukes-episcopal-wildcats/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:05.572510+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.547342+00:00"
     },
     "external:/al/mobile/st-pauls-episcopal-saints/volleyball": {
       "team": "St. Paul's Episcopal",
       "state": "AL",
       "rating": 19.2,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/mobile/st-pauls-episcopal-saints/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:05.569613+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.645093+00:00"
     },
     "external:/al/mobile/ums-wright-prep-bulldogs/volleyball": {
       "team": "UMS-Wright Prep",
       "state": "AL",
       "rating": 17.2,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/mobile/ums-wright-prep-bulldogs/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:05.760191+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.680381+00:00"
     },
     "external:/al/montgomery/montgomery-academy-eagles/volleyball": {
       "team": "Montgomery Academy",
       "state": "AL",
       "rating": 29.8,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/montgomery/montgomery-academy-eagles/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:06.009823+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.664051+00:00"
     },
     "external:/al/montgomery/trinity-presbyterian-wildcats/volleyball": {
       "team": "Trinity Presbyterian",
       "state": "AL",
       "rating": 8.5,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/montgomery/trinity-presbyterian-wildcats/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:05.945318+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.682976+00:00"
     },
     "external:/al/moody/moody-blue-devils/volleyball": {
       "team": "Moody",
       "state": "AL",
       "rating": 7.5,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/moody/moody-blue-devils/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:06.094459+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.771954+00:00"
     },
     "external:/al/northport/tuscaloosa-county-wildcats/volleyball": {
       "team": "Tuscaloosa County",
       "state": "AL",
       "rating": 4.4,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/northport/tuscaloosa-county-wildcats/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:05.907552+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.919042+00:00"
     },
     "external:/al/odenville/st-clair-county-fighting-saints/volleyball": {
       "team": "St. Clair County",
       "state": "AL",
       "rating": 13.8,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/odenville/st-clair-county-fighting-saints/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:06.187945+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.907524+00:00"
     },
     "external:/al/pelham/pelham-panthers/volleyball": {
       "team": "Pelham",
       "state": "AL",
       "rating": 16.2,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/pelham/pelham-panthers/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:06.235642+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.966602+00:00"
     },
     "external:/al/pell-city/pell-city-panthers/volleyball": {
       "team": "Pell City",
       "state": "AL",
       "rating": 7.7,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/pell-city/pell-city-panthers/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:06.394800+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.932879+00:00"
     },
     "external:/al/pike-road/pike-road-patriots/volleyball": {
       "team": "Pike Road",
       "state": "AL",
       "rating": 21.1,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/pike-road/pike-road-patriots/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:06.312671+00:00"
+      "retrieved_at": "2026-12-01T19:23:28.884362+00:00"
     },
     "external:/al/pinson/clay-chalkville-cougars/volleyball": {
       "team": "Clay-Chalkville",
       "state": "AL",
       "rating": -2.7,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/pinson/clay-chalkville-cougars/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:06.378912+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.272326+00:00"
     },
     "external:/al/red-bay/red-bay-tigers/volleyball": {
       "team": "Red Bay",
       "state": "AL",
       "rating": -7,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/red-bay/red-bay-tigers/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:06.437226+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.134238+00:00"
     },
     "external:/al/rogersville/lauderdale-county-tigers/volleyball": {
       "team": "Lauderdale County",
       "state": "AL",
       "rating": 14.2,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/rogersville/lauderdale-county-tigers/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:06.668620+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.156141+00:00"
     },
     "external:/al/semmes/mary-g-montgomery-vikings/volleyball": {
       "team": "Mary G. Montgomery",
       "state": "AL",
       "rating": 1.3,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/semmes/mary-g-montgomery-vikings/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:06.645674+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.211540+00:00"
     },
     "external:/al/spanish-fort/spanish-fort-toros/volleyball": {
       "team": "Spanish Fort",
       "state": "AL",
       "rating": 37,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/spanish-fort/spanish-fort-toros/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:06.814969+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.303803+00:00"
     },
     "external:/al/sweet-water/sweet-water-bulldogs/volleyball": {
       "team": "Sweet Water",
       "state": "AL",
       "rating": -2.5,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/sweet-water/sweet-water-bulldogs/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:06.881484+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.233635+00:00"
     },
     "external:/al/sylacauga/sylacauga-aggies/volleyball": {
       "team": "Sylacauga",
       "state": "AL",
       "rating": 6,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/sylacauga/sylacauga-aggies/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:06.807288+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.397669+00:00"
     },
     "external:/al/talladega/alabama-school-for-the-deaf-silent-warriors/volleyball": {
       "team": "Alabama School for the Deaf",
       "state": "AL",
       "rating": -22.8,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/talladega/alabama-school-for-the-deaf-silent-warriors/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:06.734439+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.469821+00:00"
     },
     "external:/al/tuscaloosa/hillcrest-patriots/volleyball": {
       "team": "Hillcrest",
       "state": "AL",
       "rating": 6.5,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/tuscaloosa/hillcrest-patriots/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:07.027142+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.458358+00:00"
     },
     "external:/al/vernon/lamar-county-bulldogs/volleyball": {
       "team": "Lamar County",
       "state": "AL",
       "rating": 11.4,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/vernon/lamar-county-bulldogs/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:07.086148+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.607233+00:00"
     },
     "external:/al/vestavia-hills/vestavia-hills-rebels/volleyball": {
       "team": "Vestavia Hills",
       "state": "AL",
       "rating": 21.7,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/vestavia-hills/vestavia-hills-rebels/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:07.096052+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.572913+00:00"
     },
     "external:/al/wetumpka/wetumpka-indians/volleyball": {
       "team": "Wetumpka",
       "state": "AL",
       "rating": 2.3,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/al/wetumpka/wetumpka-indians/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:07.258475+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.522248+00:00"
     },
     "external:/ar/little-rock/arkansas-school-for-the-deaf-leopards/volleyball": {
       "team": "Arkansas School for the Deaf",
       "state": "AR",
       "rating": -27.3,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/ar/little-rock/arkansas-school-for-the-deaf-leopards/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:07.188333+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.643088+00:00"
     },
     "external:/ar/west-memphis/west-memphis-christian-black-knights/volleyball": {
       "team": "West Memphis Christian",
       "state": "AR",
       "rating": 22.2,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/ar/west-memphis/west-memphis-christian-black-knights/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:07.238659+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.796120+00:00"
     },
     "external:/fl/milton/west-florida-baptist-academy-conquerors/volleyball": {
       "team": "West Florida Baptist Academy",
       "state": "FL",
       "rating": 7.1,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/fl/milton/west-florida-baptist-academy-conquerors/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:07.433899+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.706494+00:00"
     },
     "external:/fl/navarre/navarre-raiders/volleyball": {
       "team": "Navarre",
       "state": "FL",
       "rating": 14.2,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/fl/navarre/navarre-raiders/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:07.518739+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.807173+00:00"
     },
     "external:/ga/cave-spring/georgia-school-for-the-deaf-tigers/volleyball": {
       "team": "Georgia School for the Deaf",
       "state": "GA",
       "rating": -29.9,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/ga/cave-spring/georgia-school-for-the-deaf-tigers/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:07.484816+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.812506+00:00"
     },
     "external:/ga/jonesboro/elite-scholars-academy-knights/volleyball": {
       "team": "Elite Scholars Academy",
       "state": "GA",
       "rating": 11.8,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/ga/jonesboro/elite-scholars-academy-knights/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:07.649549+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.863589+00:00"
     },
     "external:/ga/marietta/pope-greyhounds/volleyball": {
       "team": "Pope",
       "state": "GA",
       "rating": 30.6,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/ga/marietta/pope-greyhounds/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:07.822861+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.908987+00:00"
     },
     "external:/il/red-bud/red-bud-musketeers/volleyball": {
       "team": "Red Bud",
       "state": "IL",
       "rating": 23,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/il/red-bud/red-bud-musketeers/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:07.777788+00:00"
+      "retrieved_at": "2026-12-01T19:23:29.925418+00:00"
     },
     "external:/ks/olathe/kansas-school-for-the-deaf-jackrabbits/volleyball": {
       "team": "Kansas School for the Deaf",
       "state": "KS",
       "rating": -22.3,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/ks/olathe/kansas-school-for-the-deaf-jackrabbits/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:07.755402+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.003875+00:00"
     },
     "external:/ky/danville/kentucky-school-for-the-deaf-colonels/volleyball": {
       "team": "Kentucky School for the Deaf",
       "state": "KY",
       "rating": -33.7,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/ky/danville/kentucky-school-for-the-deaf-colonels/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:07.829380+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.043457+00:00"
     },
     "external:/la/baton-rouge/louisiana-school-for-the-deaf-war-eagles/volleyball": {
       "team": "Louisiana School for the Deaf",
       "state": "LA",
       "rating": -29.8,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/la/baton-rouge/louisiana-school-for-the-deaf-war-eagles/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:07.989014+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.053807+00:00"
     },
     "external:/la/donaldsonville/ascension-catholic-bulldogs/volleyball": {
       "team": "Ascension Catholic",
       "state": "LA",
       "rating": 13.6,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/la/donaldsonville/ascension-catholic-bulldogs/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:08.026077+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.143587+00:00"
     },
     "external:/la/gonzales/east-ascension-spartans/volleyball": {
       "team": "East Ascension",
       "state": "LA",
       "rating": 6.3,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/la/gonzales/east-ascension-spartans/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:08.127367+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.259869+00:00"
     },
     "external:/la/mandeville/mandeville-skippers/volleyball": {
       "team": "Mandeville",
       "state": "LA",
       "rating": 36.3,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/la/mandeville/mandeville-skippers/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:08.221516+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.183543+00:00"
     },
     "external:/la/ruston/ruston-bearcats/volleyball": {
       "team": "Ruston",
       "state": "LA",
       "rating": 21.5,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/la/ruston/ruston-bearcats/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:08.194408+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.230730+00:00"
     },
     "external:/la/st-amant/st-amant-gators/volleyball": {
       "team": "St. Amant",
       "state": "LA",
       "rating": 13.5,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/la/st-amant/st-amant-gators/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:08.393801+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.384067+00:00"
     },
     "external:/la/watson/live-oak-eagles/volleyball": {
       "team": "Live Oak",
       "state": "LA",
       "rating": 9.6,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/la/watson/live-oak-eagles/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:08.408626+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.432619+00:00"
     },
     "external:/mo/jackson/jackson-fighting-indians/volleyball": {
       "team": "Jackson",
       "state": "MO",
       "rating": 34,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/mo/jackson/jackson-fighting-indians/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:08.446644+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.457652+00:00"
     },
     "external:/ok/sulphur/oklahoma-school-for-the-deaf-bison/volleyball": {
       "team": "Oklahoma School for the Deaf",
       "state": "OK",
       "rating": -12.6,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/ok/sulphur/oklahoma-school-for-the-deaf-bison/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:08.479047+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.473725+00:00"
     },
     "external:/sc/spartanburg/south-carolina-school-for-the-deaf-and-blind-hornets/volleyball": {
       "team": "South Carolina School for the Deaf & Blind",
       "state": "SC",
       "rating": -25.7,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/sc/spartanburg/south-carolina-school-for-the-deaf-and-blind-hornets/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:08.553044+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.515247+00:00"
     },
     "external:/tn/alamo/crockett-county-cavaliers/volleyball": {
       "team": "Crockett County",
       "state": "TN",
       "rating": 14.8,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/alamo/crockett-county-cavaliers/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:08.554611+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.479403+00:00"
     },
     "external:/tn/arlington/arlington-tigers/volleyball": {
       "team": "Arlington",
       "state": "TN",
       "rating": 34.3,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/arlington/arlington-tigers/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:08.796318+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.619250+00:00"
     },
     "external:/tn/bartlett/bartlett-panthers/volleyball": {
       "team": "Bartlett",
       "state": "TN",
       "rating": 19.3,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/bartlett/bartlett-panthers/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:08.757989+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.696596+00:00"
     },
     "external:/tn/brighton/brighton-cardinals/volleyball": {
       "team": "Brighton",
       "state": "TN",
       "rating": 4.2,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/brighton/brighton-cardinals/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:08.802700+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.713806+00:00"
     },
     "external:/tn/collierville/collierville-dragons/volleyball": {
       "team": "Collierville",
       "state": "TN",
       "rating": 27.8,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/collierville/collierville-dragons/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:08.904710+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.733441+00:00"
     },
     "external:/tn/collierville/st-georges-gryphons/volleyball": {
       "team": "St. George's",
       "state": "TN",
       "rating": 3,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/collierville/st-georges-gryphons/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:09.221459+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.808969+00:00"
     },
     "external:/tn/cordova/evangelical-christian-eagles/volleyball": {
       "team": "Evangelical Christian",
       "state": "TN",
       "rating": 18.7,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/cordova/evangelical-christian-eagles/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:08.974858+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.754702+00:00"
     },
     "external:/tn/cordova/st-benedict-at-auburndale-eagles/volleyball": {
       "team": "St. Benedict at Auburndale",
       "state": "TN",
       "rating": 9.5,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/cordova/st-benedict-at-auburndale-eagles/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:09.425703+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.861161+00:00"
     },
     "external:/tn/dyer/gibson-county-pioneers/volleyball": {
       "team": "Gibson County",
       "state": "TN",
       "rating": 3.3,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/dyer/gibson-county-pioneers/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:09.232222+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.045282+00:00"
     },
     "external:/tn/franklin/battle-ground-academy-wildcats/volleyball": {
       "team": "Battle Ground Academy",
       "state": "TN",
       "rating": 29.4,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/franklin/battle-ground-academy-wildcats/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:09.215686+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.085400+00:00"
     },
     "external:/tn/germantown/germantown-red-devils/volleyball": {
       "team": "Germantown",
       "state": "TN",
       "rating": 8.9,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/germantown/germantown-red-devils/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:09.276583+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.982047+00:00"
     },
     "external:/tn/germantown/houston-mustangs/volleyball": {
       "team": "Houston",
       "state": "TN",
       "rating": 19.6,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/germantown/houston-mustangs/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:09.323282+00:00"
+      "retrieved_at": "2026-12-01T19:23:30.986778+00:00"
     },
     "external:/tn/jackson/jackson-christian-eagles/volleyball": {
       "team": "Jackson Christian",
       "state": "TN",
       "rating": 12,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/jackson/jackson-christian-eagles/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:09.728213+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.048097+00:00"
     },
     "external:/tn/jackson/university-school-of-jackson-bruins/volleyball": {
       "team": "University School of Jackson",
       "state": "TN",
       "rating": 15.4,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/jackson/university-school-of-jackson-bruins/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:09.566876+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.200912+00:00"
     },
     "external:/tn/lakeland/lakeland-preparatory-lions/volleyball": {
       "team": "Lakeland Preparatory",
       "state": "TN",
       "rating": 12.5,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/lakeland/lakeland-preparatory-lions/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:09.753261+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.288300+00:00"
     },
     "external:/tn/lawrenceburg/lawrence-county-wildcats/volleyball": {
       "team": "Lawrence County",
       "state": "TN",
       "rating": 21.9,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/lawrenceburg/lawrence-county-wildcats/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:09.812033+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.231847+00:00"
     },
     "external:/tn/memphis/harding-academy-lions/volleyball": {
       "team": "Harding Academy",
       "state": "TN",
       "rating": -6.9,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/memphis/harding-academy-lions/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:09.842183+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.274545+00:00"
     },
     "external:/tn/memphis/hutchison-sting/volleyball": {
       "team": "Hutchison",
       "state": "TN",
       "rating": 6.7,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/memphis/hutchison-sting/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:09.747914+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.285872+00:00"
     },
     "external:/tn/memphis/lausanne-collegiate-lynx/volleyball": {
       "team": "Lausanne Collegiate",
       "state": "TN",
       "rating": 20.2,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/memphis/lausanne-collegiate-lynx/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:09.993559+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.328813+00:00"
     },
     "external:/tn/memphis/st-marys-episcopal-turkeys/volleyball": {
       "team": "St. Mary's Episcopal",
       "state": "TN",
       "rating": 24.6,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/memphis/st-marys-episcopal-turkeys/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:10.052264+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.431006+00:00"
     },
     "external:/tn/memphis/white-station-spartans/volleyball": {
       "team": "White Station",
       "state": "TN",
       "rating": 2.5,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/memphis/white-station-spartans/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:10.108873+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.443818+00:00"
     },
     "external:/tn/middleton/middleton-tigers/volleyball": {
       "team": "Middleton",
       "state": "TN",
       "rating": 3.9,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/middleton/middleton-tigers/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:10.106324+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.689494+00:00"
     },
     "external:/tn/millington/tipton-rosemark-academy-rebels/volleyball": {
       "team": "Tipton-Rosemark Academy",
       "state": "TN",
       "rating": 8.6,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/millington/tipton-rosemark-academy-rebels/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:10.212886+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.520196+00:00"
     },
     "external:/tn/nashville/middle-college/volleyball": {
       "team": "middle-college",
@@ -6457,60 +6463,60 @@
       "state": "TN",
       "rating": 35.7,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/nashville/valor-college-prep-wildcats/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:10.321149+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.540107+00:00"
     },
     "external:/tn/newbern/dyer-county-choctaws/volleyball": {
       "team": "Dyer County",
       "state": "TN",
       "rating": 25.3,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/newbern/dyer-county-choctaws/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:10.433442+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.706031+00:00"
     },
     "external:/tn/rossville/rossville-christian-academy-wolves/volleyball": {
       "team": "Rossville Christian Academy",
       "state": "TN",
       "rating": 13,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/rossville/rossville-christian-academy-wolves/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:10.415170+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.746288+00:00"
     },
     "external:/tn/selmer/mcnairy-central-bobcats/volleyball": {
       "team": "McNairy Central",
       "state": "TN",
       "rating": -4.1,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/tn/selmer/mcnairy-central-bobcats/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:10.455074+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.741083+00:00"
     },
     "external:/ut/ogden/utah-school-for-the-deaf-and-blind-eagles/volleyball": {
       "team": "Utah School for the Deaf & Blind",
       "state": "UT",
       "rating": -32.9,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/ut/ogden/utah-school-for-the-deaf-and-blind-eagles/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:10.539671+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.775831+00:00"
     },
     "external:/wi/delavan/wisconsin-school-for-the-deaf-firebirds/volleyball": {
       "team": "Wisconsin School for the Deaf",
       "state": "WI",
       "rating": -9.2,
       "season": 2026,
-      "source_updated_at": "2026-11-27",
+      "source_updated_at": "2026-11-30",
       "source_url": "https://www.maxpreps.com/wi/delavan/wisconsin-school-for-the-deaf-firebirds/volleyball/rankings/",
       "status": "fresh",
-      "retrieved_at": "2026-11-29T19:20:10.590243+00:00"
+      "retrieved_at": "2026-12-01T19:23:31.758454+00:00"
     }
   }
 }
